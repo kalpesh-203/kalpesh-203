@@ -46,13 +46,19 @@ I'm an MCA student and software developer interested in building practical appli
 - 📄 Published research work related to AI-powered railway complaint management.
 - 🏆 Hackathon Top 3 | Code-a-Thon 2nd Place.
 
+
 ## 🛠️ Technology Stack
 
 \<div align="center">
 
-\<table> \<tr> \<td align="center" width="50%"> \<h3>⚡ Languages\</h3> \<img src="[https://skillicons.dev/icons?i=java,js,python,rust](https://skillicons.dev/icons?i=java,js,python,rust)" /> \</td> \<td align="center" width="50%"> \<h3>☁️ Cloud & DevOps\</h3> \<img src="[https://skillicons.dev/icons?i=aws,docker,linux,git](https://skillicons.dev/icons?i=aws,docker,linux,git)" /> \</td> \</tr> \<tr> \<td align="center" width="33%"> \<h3>🎨 Frontend\</h3> \<img src="[https://skillicons.dev/icons?i=react,html,css](https://skillicons.dev/icons?i=react,html,css)" /> \</td> \<td align="center" width="33%"> \<h3>⚙️ Backend\</h3> \<img src="[https://skillicons.dev/icons?i=spring,nodejs](https://skillicons.dev/icons?i=spring,nodejs)" /> \</td> \<td align="center" width="33%"> \<h3>🗄️ Database\</h3> \<img src="[https://skillicons.dev/icons?i=postgres,mongodb](https://skillicons.dev/icons?i=postgres,mongodb)" /> \</td> \</tr> \</table>
+\<table>   \<tr>     \<td align="center" width="50%">       \<h3>⚡ Languages\</h3>       \<img src="[https://skillicons.dev/icons?i=java,js,python,rust](https://skillicons.dev/icons?i=java,js,python,rust)" height="45" />     \</td>     \<td align="center" width="50%">       \<h3>☁️ Cloud & DevOps\</h3>       \<img src="[https://skillicons.dev/icons?i=aws,docker,linux,git](https://skillicons.dev/icons?i=aws,docker,linux,git)" height="45" />     \</td>   \</tr> \</table>
+
+\<br/>
+
+\<table>   \<tr>     \<td align="center" width="33%">       \<h3>🎨 Frontend\</h3>       \<img src="[https://skillicons.dev/icons?i=react,html,css](https://skillicons.dev/icons?i=react,html,css)" height="45" />     \</td>     \<td align="center" width="33%">       \<h3>⚙️ Backend\</h3>       \<img src="[https://skillicons.dev/icons?i=spring,nodejs](https://skillicons.dev/icons?i=spring,nodejs)" height="45" />     \</td>     \<td align="center" width="33%">       \<h3>🗄️ Database\</h3>       \<img src="[https://skillicons.dev/icons?i=postgres,mongodb](https://skillicons.dev/icons?i=postgres,mongodb)" height="45" />     \</td>   \</tr> \</table>
 
 \</div>
+
 
 ---
 
