@@ -47,18 +47,25 @@ I'm an MCA student and software developer interested in building practical appli
 - 🏆 Hackathon Top 3 | Code-a-Thon 2nd Place.
 
 
-## 🛠️ Technology Stack
+## 🛠️ TECHNOLOGY STACK
 
-\<div align="center">
+### ⚡ LANGUAGES & ☁️ CLOUD / DEVOPS
 
-\<table>   \<tr>     \<td align="center" width="50%">       \<h3>⚡ Languages\</h3>       \<img src="[https://skillicons.dev/icons?i=java,js,python,rust](https://skillicons.dev/icons?i=java,js,python,rust)" height="45" />     \</td>     \<td align="center" width="50%">       \<h3>☁️ Cloud & DevOps\</h3>       \<img src="[https://skillicons.dev/icons?i=aws,docker,linux,git](https://skillicons.dev/icons?i=aws,docker,linux,git)" height="45" />     \</td>   \</tr> \</table>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,js,python,rust" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=aws,docker,linux,git" />
+</p>
 
-\<br/>
+### 🎨 FRONTEND · ⚙️ BACKEND · 🗄️ DATABASE
 
-\<table>   \<tr>     \<td align="center" width="33%">       \<h3>🎨 Frontend\</h3>       \<img src="[https://skillicons.dev/icons?i=react,html,css](https://skillicons.dev/icons?i=react,html,css)" height="45" />     \</td>     \<td align="center" width="33%">       \<h3>⚙️ Backend\</h3>       \<img src="[https://skillicons.dev/icons?i=spring,nodejs](https://skillicons.dev/icons?i=spring,nodejs)" height="45" />     \</td>     \<td align="center" width="33%">       \<h3>🗄️ Database\</h3>       \<img src="[https://skillicons.dev/icons?i=postgres,mongodb](https://skillicons.dev/icons?i=postgres,mongodb)" height="45" />     \</td>   \</tr> \</table>
-
-\</div>
-
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,html,css" />
+  &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=spring,nodejs" />
+  &nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb" />
+</p>
 
 ---
 
