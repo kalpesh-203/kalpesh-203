@@ -19,16 +19,18 @@
 
 Building practical software, intelligent applications, and efficient systems.
 
-\<p>
-&#x20; \<a href="[https://github.com/kalpesh-203](https://github.com/kalpesh-203)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-kalpesh--203-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-kalpesh--203-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<a href="[https://www.linkedin.com/in/kalpesh-manure/](https://www.linkedin.com/in/kalpesh-manure/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Focus-AI%20%2B%20Cloud-blueviolet?style=for-the-badge](https://img.shields.io/badge/Focus-AI%20%2B%20Cloud-blueviolet?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Open%20Source-Exploring-success?style=for-the-badge](https://img.shields.io/badge/Open%20Source-Exploring-success?style=for-the-badge)" />
-\</p>
+
+<p align="center">
+  <a href="https://github.com/kalpesh-203">
+    <img src="https://img.shields.io/badge/GitHub-kalpesh--203-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/kalpesh-manure/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-AI%20%2B%20Cloud-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Open%20Source-Exploring-success?style=for-the-badge" />
+</p>
+
 
 \</div>
 
@@ -58,7 +60,18 @@ I'm an MCA student and developer interested in building practical software solut
 | Databases              | PostgreSQL, SQL                      |
 | Development Tools      | Git, GitHub, Docker, Postman         |
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Java-Backend-orange?style=flat-square&logo=openjdk](https://img.shields.io/badge/Java-Backend-orange?style=flat-square\&logo=openjdk)" />   \<img src="[https://img.shields.io/badge/Spring_Boot-Framework-6DB33F?style=flat-square&logo=springboot](https://img.shields.io/badge/Spring_Boot-Framework-6DB33F?style=flat-square\&logo=springboot)" />   \<img src="[https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square\&logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square\&logo=python)" />   \<img src="[https://img.shields.io/badge/Rust-Systems-black?style=flat-square&logo=rust](https://img.shields.io/badge/Rust-Systems-black?style=flat-square\&logo=rust)" />   \<img src="[https://img.shields.io/badge/AWS-Cloud-FF9900?style=flat-square&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-Cloud-FF9900?style=flat-square\&logo=amazonaws\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql](https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square\&logo=postgresql)" />   \<img src="[https://img.shields.io/badge/Docker-Containers-2496ED?style=flat-square&logo=docker](https://img.shields.io/badge/Docker-Containers-2496ED?style=flat-square\&logo=docker)" /> \</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-Backend-orange?style=flat-square&logo=openjdk" />
+  <img src="https://img.shields.io/badge/Spring_Boot-Framework-6DB33F?style=flat-square&logo=springboot" />
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python" />
+  <img src="https://img.shields.io/badge/Rust-Systems-black?style=flat-square&logo=rust" />
+  <img src="https://img.shields.io/badge/AWS-Cloud-FF9900?style=flat-square&logo=amazonaws" />
+  <img src="https://img.shields.io/badge/PostgreSQL-Database-4169E1?style=flat-square&logo=postgresql" />
+  <img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=flat-square&logo=docker" />
+</p>
+
 
 ## 🛠️ Tech Stack
 
