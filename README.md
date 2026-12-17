@@ -46,69 +46,13 @@ I'm an MCA student and software developer interested in building practical appli
 - 📄 Published research work related to AI-powered railway complaint management.
 - 🏆 Hackathon Top 3 | Code-a-Thon 2nd Place.
 
-## 🧩 Technology Stack
+## 🛠️ Technology Stack
 
-### 01 / Programming Languages
+\<div align="center">
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-</p>
+\<table> \<tr> \<td align="center" width="50%"> \<h3>⚡ Languages\</h3> \<img src="[https://skillicons.dev/icons?i=java,js,python,rust](https://skillicons.dev/icons?i=java,js,python,rust)" /> \</td> \<td align="center" width="50%"> \<h3>☁️ Cloud & DevOps\</h3> \<img src="[https://skillicons.dev/icons?i=aws,docker,linux,git](https://skillicons.dev/icons?i=aws,docker,linux,git)" /> \</td> \</tr> \<tr> \<td align="center" width="33%"> \<h3>🎨 Frontend\</h3> \<img src="[https://skillicons.dev/icons?i=react,html,css](https://skillicons.dev/icons?i=react,html,css)" /> \</td> \<td align="center" width="33%"> \<h3>⚙️ Backend\</h3> \<img src="[https://skillicons.dev/icons?i=spring,nodejs](https://skillicons.dev/icons?i=spring,nodejs)" /> \</td> \<td align="center" width="33%"> \<h3>🗄️ Database\</h3> \<img src="[https://skillicons.dev/icons?i=postgres,mongodb](https://skillicons.dev/icons?i=postgres,mongodb)" /> \</td> \</tr> \</table>
 
-### 02 / Frontend & Backend
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST_APIs-2563EB?style=flat&logo=fastapi&logoColor=white" />
-</p>
-
-### 03 / AI & Intelligent Applications
-
-<p>
-  <img src="https://img.shields.io/badge/RAG-8B5CF6?style=flat" />
-  <img src="https://img.shields.io/badge/LLM_Tool_Calling-7C3AED?style=flat" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Agentic_AI-6D28D9?style=flat" />
-  <img src="https://img.shields.io/badge/Vector_Search-9333EA?style=flat" />
-</p>
-
-### 04 / Database & Cloud
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=FF9900" />
-  <img src="https://img.shields.io/badge/EC2-FF9900?style=flat&logo=amazonec2&logoColor=white" />
-  <img src="https://img.shields.io/badge/S3-569A31?style=flat&logo=amazons3&logoColor=white" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/IAM-DD344C?style=flat&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/VPC-232F3E?style=flat&logo=amazonaws&logoColor=white" />
-</p>
-
-### 05 / Developer Tools & Systems
-
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-</p>
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white" />
-</p>
+\</div>
 
 ---
 
