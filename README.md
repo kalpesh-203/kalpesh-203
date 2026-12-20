@@ -2,7 +2,7 @@
   <h1><strong>KALPESH MANURE</strong></h1>
   <p><strong>Full-Stack Developer · AI Engineering · Cloud & Systems</strong></p>
   <p><strong>Building intelligent applications. Engineering efficient systems. Exploring the cloud.</strong></p>
-</div>
+
 
   <a href="https://github.com/kalpesh-203">
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
@@ -22,7 +22,7 @@
 </p>
 
 </div>
-
+</div>
 ---
 
 ## 👨‍💻 About Me
@@ -40,6 +40,8 @@ I'm an MCA student and software developer interested in building practical appli
 
 
 ## 🛠️ TECHNOLOGY STACK
+
+<div align="center">
 
 ### ⚡ LANGUAGES & ☁️ CLOUD / DEVOPS
 
@@ -59,6 +61,7 @@ I'm an MCA student and software developer interested in building practical appli
   <img src="https://skillicons.dev/icons?i=postgres,mongodb" />
 </p>
 
+</div>
 ---
 
 ## 🚀 Featured Projects
