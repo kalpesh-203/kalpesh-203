@@ -1,6 +1,6 @@
 <p align="center">
-# KALPESH MANURE
-</p>
+<h1><b> KALPESH MANURE </b></h1>
+  
 ### Full-Stack Developer · AI Engineering · Cloud & Systems
 
 **Building intelligent applications. Engineering efficient systems. Exploring the cloud.**
@@ -16,7 +16,7 @@
     <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" />
   </a>
 </p>
-
+</p>
 <p>
   <img src="https://img.shields.io/badge/Focus-AI%20%2B%20Cloud-8B5CF6?style=flat" />
   <img src="https://img.shields.io/badge/Building-MOMOs%20Engine-2563EB?style=flat" />
