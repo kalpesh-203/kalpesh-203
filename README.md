@@ -1,6 +1,6 @@
-
+<p align="center">
 # KALPESH MANURE
-
+</p>
 ### Full-Stack Developer · AI Engineering · Cloud & Systems
 
 **Building intelligent applications. Engineering efficient systems. Exploring the cloud.**
