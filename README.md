@@ -23,7 +23,10 @@
 
 </div>
 </div>
+
+
 ---
+
 
 ## 👨‍💻 About Me
 
@@ -37,6 +40,9 @@ I'm an MCA student and software developer interested in building practical appli
 - 🐧 Interested in Linux, system architecture and memory-efficient programming.
 - 📄 Published research work related to AI-powered railway complaint management.
 - 🏆 Hackathon Top 3 | Code-a-Thon 2nd Place.
+
+
+---
 
 
 ## 🛠️ TECHNOLOGY STACK
@@ -62,7 +68,10 @@ I'm an MCA student and software developer interested in building practical appli
 </p>
 
 </div>
+
+
 ---
+
 
 ## 🚀 Featured Projects
 
