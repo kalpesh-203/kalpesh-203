@@ -1,11 +1,9 @@
-<p align="center">
-<h1><b> KALPESH MANURE </b></h1>
-  
-### Full-Stack Developer · AI Engineering · Cloud & Systems
+<div align="center">
+  <h1><strong>KALPESH MANURE</strong></h1>
+  <p><strong>Full-Stack Developer · AI Engineering · Cloud & Systems</strong></p>
+  <p><strong>Building intelligent applications. Engineering efficient systems. Exploring the cloud.</strong></p>
+</div>
 
-**Building intelligent applications. Engineering efficient systems. Exploring the cloud.**
-
-<p>
   <a href="https://github.com/kalpesh-203">
     <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" />
   </a>
