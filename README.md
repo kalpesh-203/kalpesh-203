@@ -1,10 +1,4 @@
 
-<div align="center">
-
-<!-- MOMOs Engine SVG: upload to assets/momos-engine.svg -->
-
-<img src="./assets/momos-engine.svg" width="100%" alt="MOMOs Engine" />
-
 # KALPESH MANURE
 
 ### Full-Stack Developer · AI Engineering · Cloud & Systems
